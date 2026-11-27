@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Bittu Yadav 👋 | A Data Analyst 📊
 
-<!--
-**bittuydv089/bittuydv089** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Detail-oriented *Data Analyst* skilled in transforming raw data into clear, actionable business insights. Experienced in data cleaning, exploratory data analysis (EDA), SQL querying, and building interactive dashboards.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills & Tools
+- *Programming & Querying:* Python (Pandas, NumPy, Matplotlib, Seaborn), SQL (MySQL, PostgreSQL)
+- *Data Visualization:* Microsoft Power BI, Tableau, Advanced Excel (Pivot Tables, VLOOKUP, XLOOKUP, Power Query)
+- *Tools & Workflow:* Git, GitHub, Jupyter Notebook, Google Sheets
+
+---
+
+### 📌 Featured Data Analytics Projects
+
+#### 1. 📊 Sales & Revenue Performance Dashboard
+- *Tools Used:* Power BI, SQL, Excel
+- *Key Highlights:* Analyzed sales trends, regional revenue growth, and top-performing product categories to support data-driven business decisions.
+
+#### 2. 🔍 Customer Churn Exploratory Data Analysis (EDA)
+- *Tools Used:* Python (Pandas, Seaborn, Matplotlib)
+- *Key Highlights:* Cleaned raw customer data, identified key factors behind customer drop-off, and proposed retention strategies.
+
+---
+
+### 📈 GitHub Activity & Stats
+![Bittu's GitHub Stats](https://vercel.app)
+
+---
+
+### 📫 Let's Connect!
+- *LinkedIn:* [https://www.linkedin.com/in/bittu-yadav-1153913b7/]
+- *Email:* [ybittukumar73@gmail.com]
